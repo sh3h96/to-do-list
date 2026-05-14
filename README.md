@@ -14,6 +14,9 @@ The project focuses on building a clean and organized Flutter application using 
 - Clean and responsive UI
 - Organized Flutter project structure
 
+### App Screenshot
+![To-Do List App](images/to_do_list.jpg)
+
 ## Technologies Used
 
 - Flutter
@@ -28,6 +31,7 @@ lib/
 ├── models/
 ├── screens/
 ├── widgets/
+
 ## Learning Objectives
 
 This project was developed to improve understanding of:
