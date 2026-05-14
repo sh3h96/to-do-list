@@ -1,16 +1,43 @@
-# tto_do_list
+# Today Do App
 
-A new Flutter project.
+Today Do App is a Flutter-based task management application developed as part of learning advanced Flutter concepts and state management techniques.
 
-## Getting Started
+The project focuses on building a clean and organized Flutter application using Provider for state management and reusable widget architecture.
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Add new tasks
+- Mark tasks as completed
+- Delete tasks
+- Dynamic task counter
+- Local task persistence using SharedPreferences
+- Clean and responsive UI
+- Organized Flutter project structure
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Technologies Used
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- Provider (State Management)
+- SharedPreferences
+- Material Design
+
+## Project Structure
+
+lib/
+├── models/
+├── screens/
+├── widgets/
+## Learning Objectives
+
+This project was developed to improve understanding of:
+
+- State Management using Provider
+- Flutter widget lifecycle
+- Reusable widget design
+- Managing dynamic UI updates
+- Organizing Flutter applications professionally
+
+## Author
+
+Shehab Shawqi Abduh Al-Dhahra
